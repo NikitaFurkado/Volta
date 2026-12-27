@@ -1,6 +1,6 @@
 # VOLTA
 
-**Valve Edition · Version 3.0.1 · Free guitar amp & multi-effects processor**
+**Valve Edition · Version 3.0.2 · Free guitar amp & multi-effects processor**
 
 Windows x64 | VST3 & Standalone | No activation required
 
@@ -8,13 +8,13 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 [Releases](https://github.com/NikitaFurkado/Volta/releases) · [Quick start](#quick-start) · [Support](https://github.com/NikitaFurkado/Volta/issues)
 
-> **Released:** Volta 3.0.1 Valve Public Beta is now available for Windows x64.
+> **Released:** Volta 3.0.2 Valve Public Beta is now available for Windows x64.
 
 ### Download Volta for free
 
-- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/VOLTA-3.0.1-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
-- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/Volta-3.0.1-Win64.zip) — manual installation.
-- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.0.1-beta.1).
+- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/VOLTA-3.0.2-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
+- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/Volta-3.0.2-Win64.zip) — manual installation.
+- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.0.2-beta.1).
 
 The automatically generated "Source code" archives on GitHub contain only this public documentation repository, not the proprietary plug-in code.
 
