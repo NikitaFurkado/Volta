@@ -1,2 +1,53 @@
-# Volta
-Volta by VoltaAudio — free guitar amp simulator and multi-effects processor for Windows. Official documentation and release downloads.
+# VOLTA
+
+**Valve Edition · Version 3.0.1 · Free guitar amp & multi-effects processor**
+
+Windows x64 | VST3 & Standalone | No activation required
+
+Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects processor. Build your own rig from amplifiers, cabinets and stompboxes, blend parallel signal paths, or bring your own Neural Amp Modeler (NAM) captures and impulse responses into the same workspace.
+
+[Releases](https://github.com/NikitaFurkado/Volta/releases) · [Quick start](#quick-start) · [Support](https://github.com/NikitaFurkado/Volta/issues)
+
+> **Release status:** Version 3.0.1 Valve is being prepared for its first public release. The installer is not available for download yet.
+
+## Build your guitar rig
+
+| Section | Features |
+| --- | --- |
+| Amplifiers | Volta, Aurora, Crown and Forge; Glass (clean), Crunch and Lead channels |
+| Cabinets | 12 built-in cabinet variations, dual cabinet mixing and adjustable microphone profiles |
+| Pedalboard | 15 reorderable effects: drives, distortion, fuzz, modulation, delay, reverb, pitch, EQ and more |
+| Signal routing | Serial or parallel processing with two stereo signal paths |
+| NAM & IR | Local .nam captures; two independent external IR slots (WAV, AIF/AIFF, FLAC) |
+| Presets | 50 factory presets, user presets, favourites and A/B comparison |
+| Guitar tools | Chromatic tuner for 6-, 7- and 8-string tunings; Classic and Poly transposition up to ±12 semitones |
+| Quality | Live 2×, Studio 4× and Ultra 8× oversampling; MIDI Learn |
+
+## Quick start
+
+1. Once released, choose the Windows installer on the Releases page. It includes the VST3 effect and optional Standalone application.
+2. Connect a guitar to an audio interface and start with a low output level.
+3. In a DAW, add Volta as an audio effect on your guitar track and enable input monitoring. In Standalone, choose the appropriate device and input/output in the audio settings.
+4. Choose an amp or preset, adjust gain, cabinet and microphone settings, then add effects. Watch levels to avoid clipping.
+5. Save your custom rig as a user preset. Back up your sessions and presets before updating.
+
+## Compatibility
+
+- Windows x64, VST3 and Standalone. No macOS, Linux, AU, AAX or VST2 release is currently available.
+- An audio interface is recommended for live guitar input. Standalone ASIO is not enabled in the prepared build.
+- The current Windows build is unsigned. Minimum Windows-version compatibility and clean installation are still being verified.
+- Third-party NAM captures and external IRs are not included. You can load your own compatible files.
+
+## Licence
+
+Volta is proprietary freeware. You can use it for personal and commercial music production, recordings and performances at no cost, without royalties or mandatory credit to VoltaAudio. Volta's proprietary source code is not distributed. Redistribution, resale, bundling or modification requires the rights holder's separate written permission, except as allowed by applicable law. Third-party components retain their own licences. Full freeware terms and third-party notices will accompany the release package.
+
+## Feedback & support
+
+Report issues or suggestions in [GitHub Issues](https://github.com/NikitaFurkado/Volta/issues). Please include your Volta version, Windows version, DAW or Standalone mode, sample rate, buffer size and steps to reproduce the issue. Do not include private recordings or personal information.
+
+Volta is an independent, AI-assisted development project; the developer is responsible for testing and maintaining the software.
+
+---
+
+**VoltaAudio** · Official product documentation and release repository. This repository does not contain the proprietary plug-in source code.
