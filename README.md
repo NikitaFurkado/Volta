@@ -10,6 +10,16 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 > **Release status:** Version 3.0.1 Valve is being prepared for its first public release. The installer is not available for download yet.
 
+## A look inside Volta
+
+![Volta amplifier interface](amp.png)
+
+| Pedalboard | Cabinet & microphones |
+| --- | --- |
+| ![Volta pedalboard](pedalboard.png) | ![Volta cabinets and microphones](cabinets.png) |
+
+![Volta parallel routing interface](routing.png)
+
 ## Build your guitar rig
 
 | Section | Features |
@@ -40,7 +50,7 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 ## Licence
 
-Volta is proprietary freeware. You can use it for personal and commercial music production, recordings and performances at no cost, without royalties or mandatory credit to VoltaAudio. Volta's proprietary source code is not distributed. Redistribution, resale, bundling or modification requires the rights holder's separate written permission, except as allowed by applicable law. Third-party components retain their own licences. Full freeware terms and third-party notices will accompany the release package.
+Volta is proprietary freeware. You can use it for personal and commercial music production, recordings and performances at no cost, without royalties or mandatory credit to VoltaAudio. Volta's proprietary source code is not distributed. Redistribution, resale, bundling or modification requires the rights holder's separate written permission, except as allowed by applicable law. Third-party components retain their own licences. Read the [full freeware terms](VOLTA-FREEWARE-LICENSE.txt). Third-party notices will accompany the release package.
 
 ## Feedback & support
 
