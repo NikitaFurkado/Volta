@@ -8,7 +8,15 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 [Releases](https://github.com/NikitaFurkado/Volta/releases) · [Quick start](#quick-start) · [Support](https://github.com/NikitaFurkado/Volta/issues)
 
-> **Release status:** Version 3.0.1 Valve is being prepared for its first public release. The installer is not available for download yet.
+> **Released:** Volta 3.0.1 Valve Public Beta is now available for Windows x64.
+
+### Download Volta for free
+
+- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/VOLTA-3.0.1-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
+- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/Volta-3.0.1-Win64.zip) — manual installation.
+- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.1-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.0.1-beta.1).
+
+The automatically generated "Source code" archives on GitHub contain only this public documentation repository, not the proprietary plug-in code.
 
 ## A look inside Volta
 
@@ -35,7 +43,7 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 ## Quick start
 
-1. Once released, choose the Windows installer on the Releases page. It includes the VST3 effect and optional Standalone application. Standalone adds a Start menu shortcut and an optional desktop shortcut.
+1. Download the Windows installer above. It includes the VST3 effect and optional Standalone application. Standalone adds a Start menu shortcut and an optional desktop shortcut.
 2. Connect a guitar to an audio interface and start with a low output level.
 3. In a DAW, add Volta as an audio effect on your guitar track and enable input monitoring. In Standalone, choose the appropriate device and input/output in the audio settings.
 4. Choose an amp or preset, adjust gain, cabinet and microphone settings, then add effects. Watch levels to avoid clipping.
