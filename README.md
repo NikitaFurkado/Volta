@@ -35,7 +35,7 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 ## Quick start
 
-1. Once released, choose the Windows installer on the Releases page. It includes the VST3 effect and optional Standalone application.
+1. Once released, choose the Windows installer on the Releases page. It includes the VST3 effect and optional Standalone application. Standalone adds a Start menu shortcut and an optional desktop shortcut.
 2. Connect a guitar to an audio interface and start with a low output level.
 3. In a DAW, add Volta as an audio effect on your guitar track and enable input monitoring. In Standalone, choose the appropriate device and input/output in the audio settings.
 4. Choose an amp or preset, adjust gain, cabinet and microphone settings, then add effects. Watch levels to avoid clipping.
@@ -45,7 +45,7 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 - Windows x64, VST3 and Standalone. No macOS, Linux, AU, AAX or VST2 release is currently available.
 - An audio interface is recommended for live guitar input. Standalone ASIO is not enabled in the prepared build.
-- The current Windows build is unsigned. Minimum Windows-version compatibility and clean installation are still being verified.
+- The current Windows build is unsigned. Installation and operation have been confirmed on a second Windows PC; broader Windows and DAW compatibility remains under testing.
 - Third-party NAM captures and external IRs are not included. You can load your own compatible files.
 
 ## Licence
