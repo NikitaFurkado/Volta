@@ -1,6 +1,6 @@
 # VOLTA
 
-**Valve Edition · Version 3.0.2 · Free guitar amp & multi-effects processor**
+**Valve Edition · Version 3.0.3 · Free guitar amp & multi-effects processor**
 
 Windows x64 | VST3 & Standalone | No activation required
 
@@ -8,15 +8,23 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 [Releases](https://github.com/NikitaFurkado/Volta/releases) · [Quick start](#quick-start) · [Support](https://github.com/NikitaFurkado/Volta/issues)
 
-> **Released:** Volta 3.0.2 Valve Public Beta is now available for Windows x64.
+> **Released:** Volta 3.0.3 Valve Public Beta is now available for Windows x64.
 
 ### Download Volta for free
 
-- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/VOLTA-3.0.2-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
-- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/Volta-3.0.2-Win64.zip) — manual installation.
-- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.2-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.0.2-beta.1).
+- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.3-beta.1/VOLTA-3.0.3-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
+- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.3-beta.1/Volta-3.0.3-Win64.zip) — manual installation.
+- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.3-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.0.3-beta.1).
 
 The automatically generated "Source code" archives on GitHub contain only this public documentation repository, not the proprietary plug-in code.
+
+## Updates
+
+If you use 3.0.2 or earlier, install 3.0.3 manually once. In Standalone, select **Updates** under the VOLTA logo, then **Check for updates**. You can opt in to checks at startup and daily while the app is open. Turn off **Include public beta releases** for stable versions only.
+
+Automatic downloads are optional. Volta verifies the [signed update manifest](https://github.com/NikitaFurkado/Volta/releases/download/v3.0.3-beta.1/VOLTA-Win64.json), installer size and SHA-256. The installer itself is unsigned.
+
+**Installation is manual.** Select **Show installer**, save your work, close Volta and your DAW, then run Setup and keep your existing components. VST3 does not check for updates. For a plug-in-only installation, download the installer above and select VST3 only.
 
 ## A look inside Volta
 
