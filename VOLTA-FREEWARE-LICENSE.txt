@@ -1,0 +1,20 @@
+VOLTA 3.0.1 Valve | FREEWARE LICENSE
+
+The rights holder grants a non-exclusive, worldwide, royalty-free right to
+install and use VOLTA in binary form for personal and commercial music work,
+including recording, production, mixing, live performance and paid client work.
+You may publish, sell and license the music and recordings you create using
+VOLTA without credit or royalties to the author of VOLTA.
+
+You may keep backup copies. VOLTA is proprietary freeware. No right to the
+proprietary source code is granted. Redistribution, resale, bundling or
+modification of the proprietary software requires separate written permission
+from the rights holder, except as permitted by applicable law.
+
+These terms do not restrict the rights granted by third-party licences.
+See THIRD_PARTY_NOTICES.txt and the accompanying files. You are responsible
+for permissions for any external models, recordings and impulses you load.
+
+The program is provided as is, without warranties to the extent allowed by
+law. Mandatory statutory rights remain unaffected. Back up existing sessions
+and presets before updating.
