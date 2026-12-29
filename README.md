@@ -1,6 +1,6 @@
 # VOLTA
 
-**Valve Edition · Version 3.1.0 · Free guitar amp & multi-effects processor**
+**Valve Edition · Version 3.3.0 · Free guitar amp & multi-effects processor**
 
 Windows x64 | VST3 & Standalone | No activation required
 
@@ -8,29 +8,29 @@ Volta by **VoltaAudio** is a guitar amplifier simulator and multi-effects proces
 
 [Releases](https://github.com/NikitaFurkado/Volta/releases) · [Quick start](#quick-start) · [Support](https://github.com/NikitaFurkado/Volta/issues)
 
-> **Released:** Volta 3.1.0 Valve Public Beta is now available for Windows x64.
+> **Released:** Volta 3.3.0 Valve Beta 1 is now available for Windows x64.
 
 ### Download Volta for free
 
-- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.1.0-beta.1/VOLTA-3.1.0-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
-- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.1.0-beta.1/Volta-3.1.0-Win64.zip) — manual installation.
-- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.1.0-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.1.0-beta.1).
+- **[Windows installer (.exe)](https://github.com/NikitaFurkado/Volta/releases/download/v3.3.0-beta.1/VOLTA-3.3.0-Setup-Win64.exe)** — recommended, with optional Standalone shortcuts.
+- [Windows ZIP](https://github.com/NikitaFurkado/Volta/releases/download/v3.3.0-beta.1/Volta-3.3.0-Win64.zip) — manual installation.
+- [SHA-256 checksums](https://github.com/NikitaFurkado/Volta/releases/download/v3.3.0-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/NikitaFurkado/Volta/releases/tag/v3.3.0-beta.1).
 
 The automatically generated "Source code" archives on GitHub contain only this public documentation repository, not the proprietary plug-in code.
 
-## Compare Classic and New 3.1
+## Using the 3.3 amp engine
 
-Old presets and sessions open in **Classic**. Open **NAM + CAB** (or **NAM ACTIVE**) and click **TONE: CLASSIC** to try **New 3.1**. The four built-in amps respond differently to pick attack and low frequencies. New also adjusts the built-in speakers and mic positions.
+New instances and factory presets use the current engine automatically. This beta refines how the four built-in amps respond to picking strength and recover after sustained drive. The version selectors and MATCH LEVEL control have been removed.
 
-For a level comparison, keep the panel open and play the same steady passage for two seconds in each mode, starting in Classic. In New, click **MATCH LEVEL** to apply a fixed adjustment of up to ±6 dB based on RMS before the limiter. **RESET** clears the adjustment. Save a separate preset to keep New and its level setting.
+**Older sessions and presets** recall their saved processing and level offset. To try the new sound, open **AMP → USE CURRENT**. This button appears only for an older sound. It enables the current response stages and clears the previous level offset. Adjust **Output** to compare at equal volume, then save a separate preset or project copy. Existing automation can override individual stage settings.
 
-The developer compared both modes in Studio One using the same guitar DI recorded with active pickups through an Arturia MiniFuse 2. Reopening an older DAW project remains unverified.
+The developer tested this beta on guitar. Automated tests covered VST3 state recall and all 211 host parameters. Back up your sessions before updating and check older projects in your DAW.
 
 ## Updates
 
-If you use 3.0.2 or earlier, install 3.1.0 manually. On 3.0.3 Standalone, enable **Include public beta releases** to find 3.1.0 Beta 1. In Standalone, select **Updates** under the VOLTA logo, then **Check for updates**. You can opt in to checks at startup and daily while the app is open. Turn off **Include public beta releases** for stable versions only.
+If you use 3.0.2 or earlier, install 3.3.0 manually. In Standalone 3.0.3 or later, open **Updates** under the VOLTA logo, enable **Include public beta releases**, then select **Check for updates**. You can opt in to startup and daily checks while the app is open. Turn off beta releases to check for stable versions only.
 
-Automatic downloads are optional. Volta verifies the [signed update manifest](https://github.com/NikitaFurkado/Volta/releases/download/v3.1.0-beta.1/VOLTA-Win64.json), installer size and SHA-256. The installer itself is unsigned.
+Automatic downloads are optional. Volta verifies the [signed update manifest](https://github.com/NikitaFurkado/Volta/releases/download/v3.3.0-beta.1/VOLTA-Win64.json), installer size and SHA-256. The installer itself is unsigned.
 
 **Installation is manual.** Select **Show installer**, save your work, close Volta and your DAW, then run Setup and keep your existing components. VST3 does not check for updates. For a plug-in-only installation, download the installer above and select VST3 only.
 
@@ -54,7 +54,7 @@ Automatic downloads are optional. Volta verifies the [signed update manifest](ht
 | Signal routing | Serial or parallel processing with two stereo signal paths |
 | NAM & IR | Local .nam captures; two independent external IR slots (WAV, AIF/AIFF, FLAC) |
 | Presets | 50 factory presets, user presets, favourites and A/B comparison |
-| Guitar tools | Chromatic tuner for 6-, 7- and 8-string tunings; Classic and Poly transposition up to ±12 semitones |
+| Guitar tools | Chromatic tuner for 6-, 7- and 8-string tunings; Fast and Poly transposition up to ±12 semitones |
 | Quality | Live 2×, Studio 4× and Ultra 8× oversampling; MIDI Learn |
 
 ## Quick start
